@@ -3,7 +3,15 @@
 A MERN app to track job applications and the exact resume sent for each one.
 
 ![Dashboard](docs/dashboard.png)
+## Code0 usage
+I tried to use Code0 for this project but could not complete the activities.
+- **Day 1:** I asked Code0 to inspect my repository, but the usage limit was exceeded.
+- **Day 2:** OpenRouter asked for API charges, so I could not continue.
 
+Because of this, no code here was reviewed or changed by Code0, and the 3-5 Code0
+activities are not documented.
+
+The starter code was built with the help of another AI assistant (Claude).
 ## Features
 - Email and password accounts; each user sees only their own records and resumes
 - Add, view, edit, delete applications; status tracking
